@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Ryze-x — Systems, Roblox Tooling &amp; Full-Stack AI Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090c12"/>
+      <stop offset="55%" stop-color="#0d1320"/>
+      <stop offset="100%" stop-color="#0a0d16"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="258" rx="18" ry="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatGlow {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(12px, -8px); }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .glow-shift { animation: floatGlow 9s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Obsidian Canvas -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#dotGrid)"/>
+
+    <!-- Ambient Glows -->
+    <ellipse class="glow-shift" cx="220" cy="40" rx="320" ry="180" fill="url(#glowCyan)"/>
+    <ellipse cx="990" cy="220" rx="340" ry="190" fill="url(#glowViolet)"/>
+
+    <!-- Top Highlight Bar -->
+    <rect x="180" y="1" width="840" height="2" fill="url(#accentLine)"/>
+
+    <!-- Right-side Geometric Monogram Emblem -->
+    <g transform="translate(955, 52)" opacity="0.92">
+      <rect x="0" y="0" width="184" height="156" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" stroke-width="1.2"/>
+      <!-- Mini Window Header -->
+      <circle cx="18" cy="18" r="3.5" fill="#475569"/>
+      <circle cx="31" cy="18" r="3.5" fill="#475569"/>
+      <circle cx="44" cy="18" r="3.5" fill="#475569"/>
+      <text x="168" y="21" text-anchor="end" class="mono" font-size="10" fill="#64748b">profile.rs</text>
+      <line x1="0" y1="33" x2="184" y2="33" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Code Snippet Decoration -->
+      <text x="16" y="57" class="mono" font-size="11.5" fill="#7dd3fc">const</text>
+      <text x="56" y="57" class="mono" font-size="11.5" fill="#f1f5f9">DEV</text>
+      <text x="82" y="57" class="mono" font-size="11.5" fill="#64748b">=</text>
+      <text x="94" y="57" class="mono" font-size="11.5" fill="#a78bfa">"Ryze-x"</text>
+
+      <text x="16" y="80" class="mono" font-size="11.5" fill="#64748b">stack:</text>
+      <text x="64" y="80" class="mono" font-size="11.5" fill="#34d399">["Rust",</text>
+      <text x="128" y="80" class="mono" font-size="11.5" fill="#34d399">"TS"]</text>
+
+      <text x="16" y="103" class="mono" font-size="11.5" fill="#64748b">focus:</text>
+      <text x="64" y="103" class="mono" font-size="11.5" fill="#f8fafc">DEX &amp; AI</text>
+
+      <text x="16" y="126" class="mono" font-size="11.5" fill="#64748b">build:</text>
+      <text x="64" y="126" class="mono" font-size="11.5" fill="#38bdf8">zero-bloat</text>
+
+      <!-- Bottom subtle status -->
+      <rect x="16" y="137" width="152" height="4" rx="2" fill="#1e293b"/>
+      <rect x="16" y="137" width="112" height="4" rx="2" fill="url(#accentLine)"/>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(64, 48)">
+      <rect x="0" y="0" width="218" height="28" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <circle class="pulse" cx="17" cy="14" r="4" fill="#34d399"/>
+      <text x="30" y="18" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#cbd5e1">ONLINE · BUILDING TOOLS</text>
+    </g>
+
+    <!-- Main Identity Title -->
+    <text x="62" y="142" class="sans" font-size="60" font-weight="800" letter-spacing="-1.6" fill="url(#titleGrad)">Ryze-x</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="178" class="sans" font-size="18.5" font-weight="400" fill="#94a3b8">
+      Native Rust Desktop Apps · Roblox Tooling · Full-Stack TypeScript &amp; AI Agents
+    </text>
+
+    <!-- Tech Tag Pills -->
+    <g transform="translate(64, 200)">
+      <rect x="0" y="0" width="70" height="26" rx="7" fill="#111c2e" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="35" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#7dd3fc">Rust</text>
+
+      <rect x="80" y="0" width="106" height="26" rx="7" fill="#111c2e" stroke="#1e3a5f" stroke-width="1"/>
+      <text x="133" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#7dd3fc">TypeScript</text>
+
+      <rect x="196" y="0" width="84" height="26" rx="7" fill="#16142e" stroke="#3b2f72" stroke-width="1"/>
+      <text x="238" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#c4b5fd">Luau</text>
+
+      <rect x="290" y="0" width="96" height="26" rx="7" fill="#16142e" stroke="#3b2f72" stroke-width="1"/>
+      <text x="338" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#c4b5fd">React 19</text>
+
+      <rect x="396" y="0" width="108" height="26" rx="7" fill="#0d2220" stroke="#1b4d44" stroke-width="1"/>
+      <text x="450" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#6ee7b7">AI Agents</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="258" rx="18" ry="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.2"/>
+</svg>
