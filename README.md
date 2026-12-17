@@ -101,7 +101,7 @@ I build **fast, self-contained developer tools**, **native Rust desktop studios*
 <div align="center">
 
 <a href="https://github.com/Ryze-x">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ryze-x&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6&text_color=cbd5e1&include_all_commits=true&count_private=true" alt="Ryze-x GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ryze-x&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6&text_color=cbd5e1" alt="Ryze-x GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryze-x&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1&langs_count=8" alt="Ryze-x Top Languages" />
 </a>
 
